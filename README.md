@@ -1,4 +1,4 @@
-# Hi, I'm Vitor 👋
+# Hi, I'm João Vitor 👋
 
 Bachelor of Information Technology student at **IMD/UFRN**, Natal — Brazil.  
 Building my path in tech, one project at a time.
